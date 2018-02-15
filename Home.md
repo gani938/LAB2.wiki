@@ -73,7 +73,7 @@ This page is having contact details of our team.
 
 ### Jslint
 
-Code quality using JSlit
+Code quality using JSlint
 
 ![](https://github.com/gani938/LAB2/blob/master/documentation/jslint.PNG)
 
