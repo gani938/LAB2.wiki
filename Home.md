@@ -20,21 +20,32 @@ To create a  mashup web application.
 
 ### Initial Page
 
+User can either register or signin directly if already registered. User can also signIn directly using facebook login.
+
 ![](https://github.com/gani938/LAB2/blob/master/documentation/initial_page.PNG)
 
 ### Register page
+
+Here user has to enter his details for registration
 
 ![](https://github.com/gani938/LAB2/blob/master/documentation/register%20page.PNG)
 
 ### Registered User SignIn page
 
+Here the registered user can login.
+
 ![](https://github.com/gani938/LAB2/blob/master/documentation/signin.PNG)
 
 ### Facebook User SignIn page
 
+User can also login directly from facebook's login form.
+
 ![](https://github.com/gani938/LAB2/blob/master/documentation/fbsignin.PNG)
 
 ### Home page
+
+Afterlogin user enters into home page.
+
 ![](https://github.com/gani938/LAB2/blob/master/documentation/home.PNG)
 
 ### Weather Information page
