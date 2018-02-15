@@ -1,0 +1,62 @@
+
+### Objective
+
+To create a  mashup web application.
+
+### Feature
+
+1. OAuth login from facebook
+2. Create About page, Contact page and mashup pages for displaying weather information and calorie information
+3. Mashup page with 
+4. check JS cpde using JSlint tool.
+
+### Steps
+
+1. create appId for facebook login and enable it in the profile setting. So that OAuth login can be used using facebook.
+2. Create Edamam's ApplicationId and key for using recipi apis.
+3. create login and signup pages.
+3. create navigation bar with  pages of home, about, contact, weather, calories.
+4. Using angular controller, make these pages as components so that each page can render independently.
+
+### Initial Page
+
+![](https://github.com/gani938/LAB2/blob/master/documentation/initial_page.PNG)
+
+### Register page
+
+![](https://github.com/gani938/LAB2/blob/master/documentation/register%20page.PNG)
+
+### Registered User SignIn page
+
+![](https://github.com/gani938/LAB2/blob/master/documentation/signin.PNG)
+
+### Facebook User SignIn page
+
+![](https://github.com/gani938/LAB2/blob/master/documentation/fbsignin.PNG)
+
+### Home page
+![](https://github.com/gani938/LAB2/blob/master/documentation/home.PNG)
+
+### Weather Information page
+
+![](https://github.com/gani938/LAB2/blob/master/documentation/weather.PNG)
+
+### Calories Information page
+
+![](https://github.com/gani938/LAB2/blob/master/documentation/calories.PNG)
+
+### About page
+
+![](https://github.com/gani938/LAB2/blob/master/documentation/about.PNG)
+
+### Contact Page
+
+![](https://github.com/gani938/LAB2/blob/master/documentation/contact.PNG)
+
+### Jslint
+
+![](https://github.com/gani938/LAB2/blob/master/documentation/jslint.PNG)
+
+
+
+
