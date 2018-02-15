@@ -77,6 +77,7 @@ Code quality using JSlint
 
 ![](https://github.com/gani938/LAB2/blob/master/documentation/jslint.PNG)
 
+![](https://github.com/gani938/LAB2/blob/master/documentation/jslint2.PNG)
 
 
 
