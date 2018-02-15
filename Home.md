@@ -44,27 +44,36 @@ User can also login directly from facebook's login form.
 
 ### Home page
 
-Afterlogin user enters into home page.
+After login user enters into home page.
 
 ![](https://github.com/gani938/LAB2/blob/master/documentation/home.PNG)
 
 ### Weather Information page
 
+The component for weather will display the weather details as follows
+
 ![](https://github.com/gani938/LAB2/blob/master/documentation/weather.PNG)
 
 ### Calories Information page
+
+The calories component will display calorie information as follows
 
 ![](https://github.com/gani938/LAB2/blob/master/documentation/calories.PNG)
 
 ### About page
 
+This page explains about our project idea.
+
 ![](https://github.com/gani938/LAB2/blob/master/documentation/about.PNG)
 
 ### Contact Page
 
+This page is having contact details of our team.
 ![](https://github.com/gani938/LAB2/blob/master/documentation/contact.PNG)
 
 ### Jslint
+
+Code quality using JSlit
 
 ![](https://github.com/gani938/LAB2/blob/master/documentation/jslint.PNG)
 
